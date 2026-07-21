@@ -1,0 +1,396 @@
+```html
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shamah Importação e Exportação Máquinas | Atacadista</title>
+    <meta name="description" content="Comércio atacadista especializado em importação e exportação de equipamentos de terraplanagem, mineração e peças de reposição.">
+    
+    <!-- Tailwind CSS para Estilização -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f4f8',
+                            100: '#d9e2ec',
+                            500: '#334e68',
+                            600: '#243b53',
+                            800: '#102a43',
+                            900: '#0b1d2e',
+                        },
+                        accent: {
+                            500: '#f59e0b', // Laranja industrial/trator para dar cara de maquinário pesado
+                            600: '#d97706',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-brand-50 text-brand-900 flex flex-col min-h-screen">
+
+    <!-- Header / Navbar -->
+    <header class="bg-brand-800 text-white sticky top-0 z-50 shadow-md border-b-4 border-accent-500">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="#" class="text-2xl font-bold tracking-tight flex flex-col">
+                        <span class="text-white">SHAMAH</span>
+                        <span class="text-[10px] font-normal text-accent-500 uppercase tracking-[0.2em] mt-0.5">Importação & Exportação</span>
+                    </a>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#inicio" class="text-brand-100 hover:text-white transition font-medium">Início</a>
+                    <a href="#produtos" class="text-brand-100 hover:text-white transition font-medium">Catálogo Atacadista</a>
+                    <a href="#contato" class="text-brand-100 hover:text-white transition font-medium">Contato</a>
+                </nav>
+                <div class="hidden md:flex items-center">
+                    <a href="https://wa.me/5513981958277" target="_blank" class="bg-accent-500 hover:bg-accent-600 text-white px-5 py-2.5 rounded-lg font-semibold transition flex items-center gap-2 shadow-sm">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/></svg>
+                        Fale Conosco
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="bg-brand-900 text-white py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="max-w-3xl">
+                <span class="inline-block py-1 px-3 rounded-full bg-brand-800 border border-brand-600 text-accent-500 text-sm font-semibold tracking-wide mb-6">COMÉRCIO ATACADISTA B2B</span>
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                    Soluções pesadas em Terraplanagem e Mineração.
+                </h1>
+                <p class="text-lg sm:text-xl text-brand-100 mb-10 leading-relaxed">
+                    A Shamah é o seu parceiro logístico e comercial para importação e exportação em larga escala. Fornecemos maquinário pesado e lotes de peças de reposição com condições exclusivas para distribuidores e grandes operações.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#produtos" class="bg-accent-500 hover:bg-accent-600 text-white text-center px-8 py-3.5 rounded-lg font-semibold transition shadow-md">
+                        Acessar Catálogo
+                    </a>
+                    <a href="#contato" class="border border-brand-500 hover:border-brand-100 hover:bg-brand-800 text-center px-8 py-3.5 rounded-lg font-semibold transition">
+                        Solicitar Orçamento
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="produtos" class="py-20 bg-brand-50 flex-grow">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-brand-800 mb-4">Catálogo de Atacado</h2>
+                <p class="text-brand-500 max-w-2xl mx-auto">Equipamentos de alta capacidade e peças em lotes industriais disponíveis para negociação global. Valores estimados na modalidade FOB.</p>
+            </div>
+
+            <!-- Grid de Produtos -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Produto 1: Terraplanagem -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Terraplanagem</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Escavadeira Hidráulica 22T</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Peso Operacional: 22.500 kg</li>
+                            <li>• Capacidade da Caçamba: 1.1 m³</li>
+                            <li>• Motor: Cummins QSB6.7 (160 HP)</li>
+                            <li>• Material Rodante Reforçado (HD)</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">Valor Unitário Estimado (Atacado)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 580.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20tenho%20interesse%20em%20cotação%20para%20Escavadeiras%20Hidráulicas%2022T." target="_blank" class="block w-full text-center border-2 border-brand-800 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Cotação Lote/Unidade
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 2: Terraplanagem -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Terraplanagem</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Motoniveladora Articulada</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Lâmina: 3.962 mm (13 pés)</li>
+                            <li>• Peso Operacional: 15.500 kg</li>
+                            <li>• Transmissão: Powershift 6F/3R</li>
+                            <li>• Cabine fechada com ROPS/FOPS</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">Valor Unitário Estimado (Atacado)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 750.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20tenho%20interesse%20em%20cotação%20para%20Motoniveladoras." target="_blank" class="block w-full text-center border-2 border-brand-800 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Cotação Lote/Unidade
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 3: Mineração -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Mineração</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Caminhão Articulado 40T</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Carga Útil: 40.000 kg</li>
+                            <li>• Capacidade Coroada: 24 m³</li>
+                            <li>• Tração: 6x6 Permanente</li>
+                            <li>• Sistema de Retardador Hidráulico</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">Valor Unitário Estimado (Atacado)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 2.150.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20tenho%20interesse%20no%20Caminhão%20Articulado%2040T." target="_blank" class="block w-full text-center border-2 border-brand-800 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Cotação Lote/Unidade
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 4: Mineração -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Mineração</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Britador de Mandíbula Primário</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Abertura de Alimentação: 900x1200mm</li>
+                            <li>• Capacidade de Produção: Até 400 T/h</li>
+                            <li>• Motorização Elétrica de 132 kW</li>
+                            <li>• Eixo Excêntrico em Aço Forjado</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">Valor Unitário Estimado (Atacado)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 485.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20tenho%20interesse%20no%20Britador%20de%20Mandíbula." target="_blank" class="block w-full text-center border-2 border-brand-800 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Cotação Lote/Unidade
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 5: Peças -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Peças & Componentes</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Lote: Material Rodante (Tratores)</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Correntes lubrificadas</li>
+                            <li>• Sapatas, roletes (inferior/superior)</li>
+                            <li>• Rodas guia e rodas motrizes</li>
+                            <li>• Foco em reposição para linhas CAT e Komatsu</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">A partir de (Pedido Mínimo)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 125.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20quero%20cotar%20lotes%20de%20Material%20Rodante." target="_blank" class="block w-full text-center bg-brand-100 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Consultar Estoque
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 6: Peças -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Peças & Componentes</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Lote: Bombas Hidráulicas</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Bombas de engrenagem e pistão</li>
+                            <li>• Motores de giro e translação</li>
+                            <li>• Kit de vedações industriais</li>
+                            <li>• Múltiplas marcas e especificações</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">A partir de (Pedido Mínimo)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 80.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20quero%20cotar%20lotes%20de%20Bombas%20Hidráulicas." target="_blank" class="block w-full text-center bg-brand-100 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Consultar Estoque
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 7: Terraplanagem -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Terraplanagem</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Trator de Esteira D8</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Peso Operacional: 39.000 kg</li>
+                            <li>• Lâmina Semi-U: 8.7 m³</li>
+                            <li>• Motorização: 320 HP</li>
+                            <li>• Material Rodante Heavy Duty</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">Valor Unitário Estimado (Atacado)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 1.850.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20tenho%20interesse%20no%20Trator%20de%20Esteira%20D8." target="_blank" class="block w-full text-center border-2 border-brand-800 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Cotação Lote/Unidade
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 8: Mineração -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Mineração</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Perfuratriz Rotativa</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Diâmetro do Furo: até 216 mm</li>
+                            <li>• Profundidade Máxima: até 40 m</li>
+                            <li>• Motor: Diesel 400 HP</li>
+                            <li>• Compressor de Ar Integrado</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">Valor Unitário Estimado (Atacado)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 2.450.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20tenho%20interesse%20na%20Perfuratriz%20Rotativa." target="_blank" class="block w-full text-center border-2 border-brand-800 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Cotação Lote/Unidade
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Produto 9: Peças -->
+                <div class="bg-white rounded-xl shadow-sm border border-brand-100 overflow-hidden hover:shadow-md transition flex flex-col">
+                    <div class="bg-brand-800 px-6 py-4 border-b-4 border-accent-500">
+                        <span class="text-xs font-semibold text-brand-100 uppercase tracking-wider">Peças & Componentes</span>
+                        <h3 class="text-xl font-bold text-white mt-1">Lote: Ferramentas F.E.T.</h3>
+                    </div>
+                    <div class="p-6 flex-grow flex flex-col justify-between">
+                        <ul class="text-sm text-brand-600 space-y-2 mb-6">
+                            <li>• Dentes, unhas e adaptadores</li>
+                            <li>• Aço de alta resistência (Anti-desgaste)</li>
+                            <li>• Para caçambas de escavadeiras</li>
+                            <li>• Padrão compatível CAT/Komatsu</li>
+                        </ul>
+                        <div class="border-t border-gray-100 pt-4 mt-auto">
+                            <p class="text-sm text-gray-500 mb-1">A partir de (Pedido Mínimo)</p>
+                            <p class="text-3xl font-bold text-brand-800 mb-4">R$ 45.000,00</p>
+                            <a href="https://wa.me/5513981958277?text=Olá,%20quero%20cotar%20lotes%20de%20Dentes%20e%20Ferramentas%20F.E.T." target="_blank" class="block w-full text-center bg-brand-100 hover:bg-brand-800 hover:text-white text-brand-800 font-semibold py-2.5 rounded-lg transition">
+                                Consultar Estoque
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <div class="mt-12 text-center text-sm text-gray-500 bg-white p-4 rounded-lg border border-gray-200">
+                <p><strong>Atenção Atacadistas:</strong> Os valores acima são referência (FOB) e sujeitos a alteração conforme volume do pedido, variação cambial e custos logísticos do frete marítimo. Operamos com documentação completa de DI (Declaração de Importação).</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contato" class="py-20 bg-white border-t border-brand-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-16 items-center">
+                
+                <div>
+                    <span class="text-accent-500 font-bold tracking-wider uppercase text-sm mb-2 block">Negociações B2B</span>
+                    <h2 class="text-3xl font-bold text-brand-800 mb-6">Demanda específica para sua frota ou revenda?</h2>
+                    <p class="text-brand-600 mb-8 leading-relaxed">
+                        Nossa equipe especializada realiza o <em>sourcing</em> direto das fábricas internacionais para o seu CNPJ. Entre em contato para planejamento tributário, cálculo de nacionalização e consolidação de containers.
+                    </p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center p-4 bg-brand-50 rounded-lg border-l-4 border-accent-500">
+                            <div class="bg-brand-800 p-3 rounded-full text-white mr-4">
+                                <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564c.173.087.289.129.332.202.043.073.043.423-.101.827z"/></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-brand-500 font-semibold uppercase tracking-wider">Plantão Atacado (WhatsApp)</p>
+                                <a href="https://wa.me/5513981958277" target="_blank" class="text-lg font-bold text-brand-900 hover:text-accent-600 transition">(13) 98195-8277</a>
+                            </div>
+                        </div>
+
+                        <div class="flex items-center p-4 bg-brand-50 rounded-lg">
+                            <div class="bg-brand-800 p-3 rounded-full text-white mr-4">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            </div>
+                            <div>
+                                <p class="text-sm text-brand-500 font-semibold uppercase tracking-wider">Departamento Comercial</p>
+                                <a href="mailto:Shamahimportação@gmail.com" class="text-lg font-bold text-brand-900 hover:text-accent-600 transition break-all">Shamahimportação@gmail.com</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Formulário Ilustrativo -->
+                <div class="bg-brand-800 p-8 rounded-xl shadow-lg text-white">
+                    <h3 class="text-xl font-bold mb-2">Solicitar Proposta Comercial</h3>
+                    <p class="text-brand-100 text-sm mb-6">Para agilizar, já nos informe quais equipamentos deseja importar.</p>
+                    <form class="space-y-4" onsubmit="event.preventDefault(); window.open('https://wa.me/5513981958277?text=Olá,%20acessei%20o%20site%20e%20gostaria%20de%20falar%20com%20o%20comercial%20atacadista.', '_blank');">
+                        <div>
+                            <label class="block text-sm font-medium text-brand-100 mb-1">Empresa / CNPJ</label>
+                            <input type="text" required class="w-full px-4 py-2 bg-brand-900 border border-brand-600 rounded-lg focus:ring-2 focus:ring-accent-500 focus:border-accent-500 outline-none transition text-white">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-brand-100 mb-1">Equipamentos / Lotes desejados</label>
+                            <textarea rows="3" required class="w-full px-4 py-2 bg-brand-900 border border-brand-600 rounded-lg focus:ring-2 focus:ring-accent-500 focus:border-accent-500 outline-none transition text-white"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-accent-500 text-white font-bold py-3 px-4 rounded-lg hover:bg-accent-600 transition shadow-sm mt-2">
+                            Falar no WhatsApp
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-brand-900 text-brand-100 py-10 border-t border-brand-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row justify-between items-center gap-4 text-sm">
+            <div class="text-center md:text-left">
+                <span class="font-bold text-white text-lg tracking-tight block mb-1">SHAMAH ATACADISTA</span>
+                <span class="text-gray-400">Importação e Exportação de Máquinas e Peças</span>
+            </div>
+            
+            <div class="text-center md:text-right">
+                <p class="mb-1">&copy; 2026 Todos os direitos reservados.</p>
+                <p class="font-mono text-accent-500 bg-brand-800 px-3 py-1 rounded inline-block mt-2 font-bold tracking-wider">CNPJ: 10.687.998/0001-06</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
+
+
+
+```
